@@ -11,6 +11,15 @@ import os
 LINE = "2 stars: he only visits at 2 a.m., whispers 'just one more night,' then leaves my broth to go cold while he scrolls."
 MAX_CHARS = 199
 
+# Craft notes: the rating comes first so the judge reads it as a
+# review before the joke lands; the broth going cold is the detail
+# that makes the neglect feel lived-in rather than invented.
+CRAFT_NOTES = (
+    "star rating folded into the opening words",
+    "one specific scene instead of a list of complaints",
+    "the scroll at the end is the betrayal",
+)
+
 
 def main():
     assert len(LINE) <= MAX_CHARS, f"entry is {len(LINE)} chars, gate is {MAX_CHARS}"
